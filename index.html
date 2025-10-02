@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HKBP Gedung Johor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Warna Khas HKBP: Biru tua, Emas, Putih */
+        :root {
+            --hkbp-blue: #004d80; /* Biru Tua/Navy */
+            --hkbp-gold: #ffc107; /* Emas */
+            --hkbp-light: #f8f9fa; /* Putih/Abu Muda */
+        }
+
+        /* Navigasi */
+        .navbar-hkbp {
+            background-color: rgb(95, 58, 10);
+        }
+        .navbar-brand, .nav-link {
+            background-color:transparent;
+        }
+        .nav-link:hover {
+            color: var(--hkbp-gold) !important;
+        }
+
+        /* HERO HEADER */
+        .hero-hkbp {
+            background-image: url(00.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color:transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4); /* Overlay gelap */
+        }
+        .hero-content {
+            z-index: 10;
+        }
+
+        /* Efek Card 3D */
+        .card-3d {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border: 1px solid var(--hkbp-blue);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-3d:hover {
+            transform: translateY(-5px) scale(1.02); /* Sedikit naik dan membesar */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 6px 6px rgba(0, 0, 0, 0.15); /* Bayangan lebih jelas */
+        }
+
+        /* Styling Konten Utama */
+        .section-title {
+            color: var(--hkbp-blue);
+            border-bottom: 3px solid var(--hkbp-gold);
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        /* Gaya Khusus untuk Gambar Card Kecil */
+        .card-img-small {
+            width: 100%;
+            height: 150px; /* Tinggi yang lebih kecil */
+            object-fit: cover; /* Memastikan gambar tetap proporsional */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-hkbp sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-cross me-2" style="color: var(--hkbp-gold);"></i>HKBP
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#pengenalan">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sejarah">Sejarah</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visi-misi">Visi & Misi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#jadwal">Jadwal</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-hkbp">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="display-4 fw-bold">HKBP Gedung Johor</h1>
+            <p class="lead">Menjadi Berkat bagi Dunia</p>
+            <a href="#jadwal" class="btn btn-lg btn-warning text-dark mt-3 fw-bold"><i class="far fa-calendar-alt me-2"></i> Lihat Jadwal Ibadah</a>
+        </div>
+    </header>
+
+    <section id="informasi-cepat" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4 section-title">Informasi & Berita Terbaru</h2>
+            <div class="row g-4">
+                
+                <div class="col-md-4">
+                    <div class="card card-3d h-100">
+                        <img src="2.jpg" class="card-img-top card-img-small" alt="Warta Minggu">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-bullhorn me-2"></i> Warta Minggu</h5>
+                            <p class="card-text">Ringkasan Khotbah dan Pengumuman Seputar Gereja Minggu ini. Baca selengkapnya untuk detail acara dan kegiatan.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Baca Detail</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card card-3d h-100">
+                        <div class="card-header bg-warning text-dark fw-bold">
+                            <i class="far fa-clock me-2"></i> Jadwal Ibadah Minggu
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title text-dark fw-bold">Pkl. 07.30 WIB (Pagi)</h6>
+                            <p class="card-text mb-1 small">Pengkhotbah: Diak. Mesti B. I. Sihotang</p>
+                            <hr class="my-2">
+                            <h6 class="card-title text-dark fw-bold">Pkl. 10.00 WIB (Siang)</h6>
+                            <p class="card-text mb-1 small">Pengkhotbah: Pdt. Sadrak S. Hutauruk, M.Th</p>
+                            <hr class="my-2">
+                            <h6 class="card-title text-dark fw-bold">Pkl. 17.30 WIB (Sore)</h6>
+                            <p class="card-text mb-1 small">Pengkhotbah: Diak. Mesti B. I. Sihotang</p>
+                            
+                            <a href="#jadwal" class="btn btn-sm btn-outline-warning text-dark mt-3">Lihat Jadwal Lengkap</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card card-3d h-100">
+                        <img src="cip.jpg" class="card-img-top card-img-small" alt="Kegiatan Naposobulung">
+                        <div class="card-body">
+                            <h5 class="card-title text-success"><i class="fas fa-users me-2"></i> Naposobulung HKBP</h5>
+                            <p class="card-text">Ayo bergabung dalam persekutuan kaum muda HKBP! Diskusi rutin, kegiatan sosial, dan latihan paduan suara.</p>
+                            <a href="#" class="btn btn-sm btn-outline-success">Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <main class="container py-5">
+        
+        <section id="pengenalan" class="mb-5">
+            <h2 class="section-title">Pengenalan HKBP</h2>
+            <div class="row">
+                <div class="col-lg-8">
+                    <p class="lead">Huria Batak Kristen Protestan (HKBP) adalah gereja beraliran Lutheran di Indonesia, khususnya di kalangan masyarakat Batak Toba. HKBP didirikan pada <strong>7 Oktober 1861</strong> dan merupakan salah satu organisasi gereja terbesar di Asia, berpusat di Pearaja, Tarutung, Sumatera Utara.</p>
+                    <p>HKBP berkomitmen untuk menjadi gereja yang <strong>Inklusif, Dialogis, dan Terbuka</strong>, serta mampu mengembangkan kehidupan yang bermutu di dalam kasih Kristus. Gereja ini aktif dalam pelayanan diakonia, pendidikan, dan penyampaian pesan kenabian kepada masyarakat dan negara.</p>
+                </div>
+               
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="sejarah" class="mb-5">
+            <h2 class="section-title">Sejarah Singkat HKBP</h2>
+            <p>Sejarah HKBP bermula dari kedatangan para penginjil, salah satunya yang paling terkenal adalah <strong>Ingwer Ludwig Nommensen</strong> dari Rheinische Missionsgesellschaft (RMG) Jerman, yang tiba di Tanah Batak pada tahun 1862. Tanggal <strong>7 Oktober 1861</strong> diperingati sebagai hari lahir HKBP, ditandai dengan perundingan para misionaris untuk membagi wilayah pelayanan.</p>
+            <p>Pada tahun 1931, HKBP menjadi gereja mandiri yang pertama di Hindia Belanda. Perjalanan HKBP penuh dengan dinamika, namun selalu berpegang teguh pada ajaran Lutheran dan komitmen untuk melayani jemaat dan masyarakat luas.</p>
+        </section>
+
+        <hr>
+
+        <section id="visi-misi" class="mb-5">
+            <h2 class="section-title">Visi & Misi</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card bg-primary text-white card-3d h-100">
+                        <div class="card-body">
+                            <h4 class="card-title"><i class="fas fa-eye me-2"></i> Visi</h4>
+                            <p class="card-text"><strong>HKBP</strong> menjadi berkat bagi dunia melalui pelayanan yang inklusif, dialogis dan terbuka, serta mampu mengembangkan kehidupan yang bermutu di dalam kasih Tuhan Yesus Kristus.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-dark text-white card-3d h-100">
+                        <div class="card-body">
+                            <h4 class="card-title"><i class="fas fa-rocket me-2"></i> Misi</h4>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check-circle me-2 text-warning"></i> Beribadah kepada Allah Tri Tunggal.</li>
+                                <li><i class="fas fa-check-circle me-2 text-warning"></i> Mendidik  jemaat menjadi anak Allah dan warga negara yang baik.</li>
+                                <li><i class="fas fa-check-circle me-2 text-warning"></i> Mengabarkan Injil dan menyampaikan pesan kebaikan.</li>
+                                <li><i class="fas fa-check-circle me-2 text-warning"></i> Membangun dan mengembangkan kerjasama antar gereja.</li>
+                                <li><i class="fas fa-check-circle me-2 text-warning"></i> Mengembangkan Penatalayanan.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="jadwal" class="mb-5">
+            <h2 class="section-title">Jadwal Ibadah dan Kegiatan Lengkap</h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    <thead class="bg-info text-white">
+                        <tr>
+                            <th>Hari/Tanggal</th>
+                            <th>Waktu</th>
+                            <th>Jenis Kegiatan</th>
+                            <th>Pengkhotbah / Pelayan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Minggu</td>
+                            <td>07.30 WIB</td>
+                            <td>Kebaktian Minggu Pagi</td>
+                            <td>Pengkhotbah: Diak. Mesti B. I. Sihotang</td>
+                        </tr>
+                        <tr>
+                            <td>Minggu</td>
+                            <td>10.00 WIB</td>
+                            <td>Kebaktian Minggu Siang</td>
+                            <td>Pengkhotbah: Pdt. Sadrak S. Hutauruk, M.Th</td>
+                        </tr>
+                        <tr>
+                            <td>Minggu</td>
+                            <td>17.30 WIB</td>
+                            <td>Kebaktian Minggu Sore</td>
+                            <td>Pengkhotbah: Diak. Mesti B. I. Sihotang</td>
+                        </tr>
+                        <tr>
+                            <td>Jumat</td>
+                            <td>19.00 WIB</td>
+                            <td>Latihan Natal</td>
+                            <td>Chintya Pane</td>
+                        </tr>
+                        <tr>
+                            <td>Sabtu</td>
+                            <td>19.30 WIB</td>
+                            <td>Persekutuan Naposobulung (Latihan Koor)</td>
+                            <td>Dina Rosari H. Siahaan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="rekomendasi" class="mb-5">
+            <h2 class="section-title">Informasi Tambahan</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-3d h-100 border-success">
+                        <div class="card-body">
+                            <h5 class="card-title text-success"><i class="fas fa-hand-holding-heart me-2"></i> Pelayanan Diakonia</h5>
+                            <p class="card-text">Informasi program sosial, bantuan kesehatan, dan donasi untuk panti asuhan/panti jompo yang dikelola HKBP Gedung Johor.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-3d h-100 border-danger">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger"><i class="fas fa-music me-2"></i> Kesenian & Budaya Batak</h5>
+                            <p class="card-text">Informasi pengembangan musik gereja, Paduan Suara (Koor Ama/Ina, Naposobulung), dan pelestarian Budaya Gereja.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-3d h-100 border-info">
+                        <div class="card-body">
+                            <h5 class="card-title text-info"><i class="fas fa-podcast me-2"></i> Siaran Ibadah Online</h5>
+                            <p class="card-text">Informasi layanan live streaming dan rekaman khotbah terbaru di YouTube HKBP Gedung Johor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="kontak" class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2025 HKBP Gedung Johor. Lokasi: Jl A.H Nasution No 13 | Email: hkbpjohor@gmail.com</p>
+            <p class="mb-0">
+                <a href="#" class="text-warning me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-warning me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-warning"><i class="fab fa-youtube"></i></a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
